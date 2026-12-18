@@ -92,3 +92,16 @@
     - It's ideal for customer engagement use cases where structured, multi-turn conversations are key.
 - Gemini Enterprise Agent Platform
     - Gemini Enterprise Agent Platform is an agent development platform that helps developers create agents with their desired level of abstraction. It offers several capabilities, including the Agent Development Kit (ADK), Agent Garden, Agent Engine, and the Gemini API.
+
+Knowledge consolidation
+0/10
+[ ] Differences between AI, ML, generative AI and LLMs
+[ ] Differences between LLMs, chatbots and AI agents
+[ ] Anatomy and execution lifecycle of an AI agent
+[ ] Reasoning, planning and tool calling
+[ ] Agent memory, state and sessions
+[ ] Google's agentic AI ecosystem
+[ ] Gemini Enterprise vs ADK vs managed AI infrastructure
+[ ] Single-agent and multi-agent architectures
+[ ] MCP vs A2A
+[ ] Agent evaluation, security and governance
