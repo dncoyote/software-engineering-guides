@@ -1,0 +1,43 @@
+# Python
+- Indentation, dynamic vs. strong typing, truthiness, and None vs. null
+- Dynamic versus static typing, strong versus weak typing, and runtime versus compile-time type checking
+- Variables, assignment, built-in data types (int, float, bool, str), and type conversion
+- Arithmetic, comparison, logical, identity and membership operators
+- Conditional statements (if, elif, else) and conditional expressions
+- Control flow (for, while, range(), break, continue, pass)
+- list, tuple, set, dict (counterparts to ArrayList, immutable tuples/records, HashSet, HashMap)
+- Common collection methods, indexing, dictionary iteration, get(), keys(), values() and items()
+- Comprehensions (list/dict/set) vs. Java Streams API
+- String formatting (f-strings), slicing, unpacking (*args, **kwargs), and enumerate/zip
+- Mutable vs. immutable objects, object references, aliasing and hashability
+- Mutable default argument pitfall & shallow vs. deep copy
+- Function definitions, parameters, return values, positional arguments, keyword arguments and default arguments
+- Python argument-passing semantics compared with Java
+- First-class functions, lambdas, closures (skim), and decorators (skim) (vs. Java functional interfaces & annotations)
+- Variable scope and the LEGB rule, global and nonlocal
+- Classes, __init__, self, @property (skim), dunder methods (__str__, __repr__, __eq__) (skim)
+- Instance attributes versus class attributes, instance methods, class methods and static methods
+- Basic inheritance, polymorphism, duck typing and encapsulation conventions
+- @dataclass (skim) and Enum (skim) (vs. Java record and enum)
+- Context managers (with statement vs. Java try-with-resources)
+- Exceptions (try/except/else/finally, custom exceptions, EAFP vs. LBYL)
+- Common built-in exceptions (TypeError, ValueError, KeyError, IndexError, AttributeError) and the raise statement
+---
+- Modern type hints (list[str], dict[str, Any], str | None, Callable, Optional)
+- Runtime behavior of type annotations and the distinction between static type checking and runtime validation
+- Runtime validation with Pydantic (BaseModel, Field, model_dump(), model_validate_json()) vs. Java DTOs + Jackson/Bean Validation (skim)
+- Standard json module (loads, dumps, load, dump) and handling malformed payloads
+- Why structured schemas matter for LLM tool calling and structured outputs
+- Python modules, packages and imports (import, from ... import ...)
+- Standard library versus third-party libraries
+- Dependency management using pip, virtual environments (venv) and requirements.txt compared with Maven
+- The purpose of if __name__ == "__main__":
+- Basic file handling and resource management
+---
+- async/await, coroutines, event loop, and asyncio.gather() (skim) vs. Java CompletableFuture / Virtual Threads
+- Synchronous versus asynchronous execution, blocking versus non-blocking I/O
+- Making HTTP requests with httpx / requests (headers, auth tokens, timeouts, retries (skim), status checks)
+- Environment variables & secrets (os.environ, .env, python-dotenv)
+- How Google ADK / agent frameworks use Python functions, docstrings, and type annotations to generate tool schemas
+- Input validation, structured tool inputs and outputs, and error handling for agent tools
+- Implement a small Python function that retrieves information, processes a JSON response and returns structured data suitable for use as an AI agent tool
