@@ -208,3 +208,79 @@
 - You can use this system to accelerate content delivery in your application by using Cloud CDN - Content Delivery Network.
 - This means your customers will experience lower network latency, the origins of your content will experience reduced load, and you can even save money.
 - After an Application Load Balancer is set up, Cloud CDN can be enabled with a single checkbox.
+
+## Storage in Cloud
+- Google Cloud’s five core storage products: 
+    - Cloud Storage 
+    - Cloud SQL 
+    - Spanner
+    - Firestore 
+    - Bigtable
+### Cloud Storage
+- Object storage is a computer data storage architecture that manages data as “objects” and not as a file and folder hierarchy (file storage), or as chunks of a disk (block storage).
+- These objects are stored in a packaged format which contains the binary form of the actual data itself, as well as relevant associated meta-data (such as date created, author, resource type, and permissions), and a globally unique identifier.
+- These unique keys are in the form of URLs, which means object storage interacts well with web technologies.
+- Data commonly stored as objects include video, pictures, and audio recordings.
+- Cloud Storage is Google’s object storage product.
+- A few examples include serving website content, storing data for archival and disaster recovery, and distributing large data objects to end users via Direct Download.
+- Cloud Storage’s primary use is whenever binary large-object storage (also known as a “BLOB”) is needed for online content such as videos and photos, for backup and archived data and for storage of intermediate results in processing workflows.
+- Cloud Storage files are organized into buckets.
+- A bucket needs a globally unique name and a specific geographic location for where it should be stored, and an ideal location for a bucket is where latency is minimized.
+- The storage objects offered by Cloud Storage are immutable, which means that you do not edit them, but instead a new version is created with every change made.
+- If you choose to use versioning, Cloud Storage will keep a detailed history of modifications -- that is, overwrites or deletes -- of all objects contained in that bucket.
+- Because storing and retrieving large amounts of object data can quickly become expensive, Cloud Storage also offers lifecycle management policies.
+- For example, you could tell Cloud Storage to delete objects older than 365 days; or to delete objects created before January 1, 2013; or to keep only the 3 most recent versions of each object in a bucket that has versioning enabled.
+
+#### Cloud Storage : Storage classes and Data Transfer 
+- There are four primary storage classes in Cloud Storage.
+    - The first is Standard Storage. Standard Storage is considered best for frequently accessed, or “hot,” data. It’s also great for data that’s stored for only brief periods of time.
+    - The second storage class is Nearline Storage. This is best for storing infrequently accessed data, like reading or modifying data on average once a month or less. Examples might include data backups, long-tail multimedia content, or data archiving.
+    - The third storage class is Coldline Storage. This is also a low-cost option for storing infrequently accessed data. However, as compared to Nearline Storage, Coldline Storage is meant for reading or modifying data, at most, once every 90 days.
+    - The fourth storage class is Archive Storage. This is the lowest-cost option, used ideally for data archiving, online backup, and disaster recovery. It’s the best choice for data that you plan to access less than once a year, because it has higher costs for data access and operations and a 365-day minimum storage duration.
+- Although each of these four classes has differences, it’s worth noting there are several characteristics that apply across all of these storage classes. These include: Unlimited storage with no minimum object size requirement, worldwide accessibility and locations, low latency and high durability, a uniform experience, which extends to security, tools, and APIs, and geo-redundancy if data is stored in a multi-region or dual-region.
+- Cloud Storage also provides a feature called Autoclass, which automatically transitions objects to appropriate storage classes based on each object's access pattern. The feature moves data that is not accessed to colder storage classes to reduce storage cost and moves data that is accessed to Standard storage to optimize future accesses. Autoclass simplifies and automates cost saving for your Cloud Storage data.
+- Storage Transfer Service enables you to import large amounts of online data into Cloud Storage quickly and cost-effectively. The Storage Transfer Service lets you schedule and manage batch transfers to Cloud Storage from another cloud provider, from a different Cloud Storage region, or from an HTTP(S) endpoint.
+- Cloud Storage’s tight integration with other Google Cloud products and services means that there are many additional ways to move data into the service. For example, you can import and export tables to and from both BigQuery and Cloud SQL.
+- You can also store App Engine logs, Firestore backups, and objects used by App Engine applications, like images.
+- Cloud Storage can also store instance startup scripts, Compute Engine images, and objects used by Compute Engine applications.
+
+### Cloud SQL 
+- Cloud SQL offers fully managed relational databases, including Cloud SQL for MySQL, Cloud SQL for PostgreSQL, and Cloud SQL for SQL Server as a service.
+- It’s designed to hand off mundane, but necessary and often time-consuming, tasks to Google— like applying patches and updates, managing backups, and configuring replications—so your focus can be on building great applications.
+- It can scale up to 128 processor cores, 864 GB of RAM, and 64 TB of storage.
+- It supports automatic replication scenarios, such as from a Cloud SQL primary instance, an external primary instance, and external MySQL instances.
+- Cloud SQL supports managed backups, so backed-up data is securely stored and accessible if a restore is required.
+- The cost of an instance covers seven backups.
+- Cloud SQL encrypts customer data when on Google’s internal networks and when stored in database tables, temporary files, and backups.
+- And it includes a network firewall, which controls network access to each database instance.
+- A benefit of Cloud SQL instances is that they are accessible by other Google Cloud services, and even external services.
+- Cloud SQL can be used with App Engine using standard drivers like Connector/J for Java or MySQLdb for Python.
+### Spanner
+- Spanner is a fully managed relational database service that scales horizontally, is strongly consistent, and speaks SQL.
+- Battle tested by Google’s own mission- critical applications and services, Spanner is the service that powers Google’s $400 billion business.
+- Spanner is especially suited for applications that require a SQL relational database management system with joins and secondary indexes, built-in high availability, external consistency, and high numbers of input and output operations per second.
+- We’re talking tens of thousands of reads and writes per second or more.
+### Firestore 
+- Firestore is a flexible, horizontally scalable, NoSQL cloud database for mobile, web, and server development.
+- With Firestore, data is stored in documents and then organized into collections.
+- Documents can contain complex nested objects in addition to subcollections.
+- Each document contains a set of key-value pairs.
+- For example, a document to represent a user has the keys for the firstname and lastname with the associated values.
+- Firestore’s NoSQL queries can then be used to retrieve individual, specific documents or to retrieve all the documents in a collection that match your query parameters.
+- Queries can include multiple, chained filters and combine filtering and sorting options.
+- They're also indexed by default, so query performance is proportional to the size of the result set, not the dataset.
+- Firestore uses data synchronization to update data on any connected device.
+- However, it's also designed to make simple, one-time fetch queries efficiently.
+- It caches data that an app is actively using, so the app can write, read, listen to, and query data even if the device is offline. When the device comes back online, Firestore synchronizes any local changes back to Firestore.
+- Firestore leverages Google Cloud’s powerful infrastructure: automatic multi-region data replication, strong consistency guarantees, atomic batch operations, and real transaction support.
+### Bigtable
+- Bigtable is Google's NoSQL big data database service.
+- It's the same database that powers many core Google services, including Search, Analytics, Maps, and Gmail.
+- Bigtable is designed to handle massive workloads at consistent low latency and high throughput, so it's a great choice for both operational and analytical applications, including Internet of Things, user analytics, and financial data analysis.
+- When deciding which storage option is best, customers often choose Bigtable if: They’re working with more than 1TB of semi-structured or structured data. Data is fast with high throughput, or it’s rapidly changing. They’re working with NoSQL data.
+- Typically this is used to serve data to applications, dashboards, and data services.
+- Data can also be streamed in through a variety of popular stream processing frameworks like Dataflow Streaming, Spark Streaming, and Storm.
+- And if streaming is not an option, data can also be read from and written to Bigtable through batch processes like Hadoop MapReduce, Dataflow, or Spark.
+- Often, summarized or newly calculated data is written back to Bigtable or to a downstream database.
+![Screenshot](../assets/storage-options.jpg)
+
