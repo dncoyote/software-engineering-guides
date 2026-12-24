@@ -168,3 +168,43 @@
     - Google Cloud SDK and Cloud Shell - It includes the Google Cloud CLI, which provides the main command-line interface for Google Cloud products and services, as well as dedicated tools like bq, a command-line tool for BigQuery.
     - APIs - Google provides Cloud Client libraries and Google API Client libraries in many popular languages to take a lot of the drudgery out of the task of calling Google Cloud from your code. Languages currently represented in these libraries are Java, Python, PHP, C#, Go, Node.js, Ruby, and C++.
     - Google Cloud app - can be used to start, stop, and use SSH to connect to Compute Engine instances and see logs from each instance.
+
+## Virtual Private Cloud Networking 
+- A virtual private cloud, or VPC, is a secure, individual, private cloud-computing model hosted within a public cloud – like Google Cloud!
+- On a VPC, customers can run code, store data, host websites, and do anything else they could do in an ordinary private cloud, but this private cloud is hosted remotely by a public cloud provider.
+- This means that VPCs combine the scalability and convenience of public cloud computing with the data isolation of private cloud computing.
+- VPC networks connect Google Cloud resources to each other and to the internet.
+- This includes segmenting networks, using firewall rules to restrict access to instances, and creating static routes to forward traffic to specific destinations.
+### Compute Engine
+- With Compute Engine, users can create and run virtual machines on Google infrastructure.
+- There are no upfront investments, and thousands of virtual CPUs can run on a system that’s designed to be fast and to offer consistent performance.
+- Each virtual machine contains the power and functionality of a full-fledged operating system.
+- This means a virtual machine can be configured much like a physical server: by specifying the amount of CPU power and memory needed, the amount and type of storage needed, and the operating system.
+- A virtual machine instance can be created via the Google Cloud console, which is a web-based tool to manage Google Cloud projects and resources, the Google Cloud CLI, or the Compute Engine API.
+### Scaling VM's
+- With Compute Engine, you can choose the most appropriate machine properties for your instances, like the number of virtual CPUs and the amount of memory, by using a set of predefined machine types, or by creating custom machine types.
+- Compute Engine has a feature called Autoscaling, where VMs can be added to or subtracted from an application based on load metrics.
+- The other part of making that work is balancing the incoming traffic among the VMs.
+- Google’s Virtual Private Cloud (VPC) supports several different kinds of load balancing
+### Cloud Load balancing  
+- The job of a load balancer is to distribute user traffic across multiple instances of an application.
+- By spreading the load, load balancing reduces the risk that applications experience performance issues.
+- Cloud Load Balancing is a fully distributed, software-defined, managed service for all your traffic.
+- And because the load balancers don’t run in VMs that you have to manage, you don’t have to worry about scaling or managing them.
+- You can put Cloud Load Balancing in front of all of your traffic: HTTP or HTTPS, other TCP and SSL traffic, and UDP traffic too.
+- Cloud Load Balancing provides cross-region load balancing, including automatic multi-region failover, which gently moves traffic in fractions if backends become unhealthy.
+- Cloud Load Balancing reacts quickly to changes in users, traffic, network, backend health, and other related conditions.
+### Cloud DNS and Cloud CDN
+#### DNS
+- DNS is what translates internet hostnames to addresses, and as you might imagine, Google has a highly developed DNS infrastructure.
+- It’s a managed DNS service that runs on the same infrastructure as Google.
+- It has low latency and high availability, and it’s a cost-effective way to make your applications and services available to your users.
+- The DNS information you publish is served from redundant locations around the world.
+- Cloud DNS is also programmable.
+- You can publish and manage millions of DNS zones and records using the Cloud console, the command-line interface, or the API.
+#### CDN 
+- Google also has a global system of edge caches.
+- Edge caching refers to the use of caching servers to store content closer to end users.
+- You can use this system to accelerate content delivery in your application by using Cloud CDN - Content Delivery Network.
+- This means your customers will experience lower network latency, the origins of your content will experience reduced load, and you can even save money.
+- After an Application Load Balancer is set up, Cloud CDN can be enabled with a single checkbox.
